@@ -3205,7 +3205,7 @@ static void console_draw(WINDOW *w, const char *title) {
             bx = (wid - maxw) / 2;              /* 整块按最宽那行居中 */
             if (bx < 1) bx = 1;
             /* 整块居中，块内一律左对齐（[INFO] 也贴块的左边） */
-            put_u8(w, y0, bx, "[INFO]", wid, COLOR_PAIR(95) | A_BOLD);
+            put_u8(w, y0, bx, "[提示]", wid, COLOR_PAIR(95) | A_BOLD);
             for (i2 = 0; i2 < 5; i2++)
                 put_u8(w, y0 + 1 + i2, bx, lines[i2], wid, g_grey);
         }
