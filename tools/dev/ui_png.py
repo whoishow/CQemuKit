@@ -1,8 +1,4 @@
-"""把 cqemukit 的界面抓成 PNG：pty 起程序 -> pyte 回放 -> PIL 按真彩渲染。
 
-用法：python3 tools/ui_png.py <可执行文件> <输出.png> [按键序列...]
-按键用 \x1b[B 这类转义写，方便直接对照键盘。
-"""
 import os, pty, select, sys, time, fcntl, termios, struct
 import pyte
 from PIL import Image, ImageDraw, ImageFont

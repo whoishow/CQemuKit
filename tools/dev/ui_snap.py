@@ -1,4 +1,4 @@
-"""在真 pty 里跑 cqemukit，用 pyte 把屏幕还原成文本，用来肉眼验证界面排布。"""
+
 import os, pty, select, sys, time, fcntl, termios, struct
 import pyte
 
